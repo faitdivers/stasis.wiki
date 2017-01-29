@@ -25,3 +25,14 @@ TODO
 
 ### End Game
 TODO
+
+
+## Mechanics draft
+
+### Final Proposal - Stealth and Wits
+Based on the initial proposals a mix between a camouflage / stealth and a classical hack & slash rogue-like game was chosen.
+
+Main Characteristics:
+2D (slight angle) or 2.5D view
+
+Examples: 2D (slight angle)
