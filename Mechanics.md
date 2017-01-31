@@ -3,12 +3,6 @@ Based on the initial proposals a mix between a camouflage / stealth and a classi
 
 ## Main Characteristics:
 - 2D (slight angle) or 2.5D view
-
-Examples: 2D (slight angle)
-![](https://www.google.pt/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjaxdXb8efRAhUDnRQKHRgVD-4QjRwIBw&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D122788084&bvm=bv.145822982,d.amc&psig=AFQjCNF59QkWOiBq_DUu0na97_m20voJig&ust=1485797650573207)
-
-![](https://www.google.pt/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwid-uf28efRAhWCuxQKHbAdCe0QjRwIBw&url=http%3A%2F%2Fwww.ign.com%2Fboards%2Fthreads%2Fpoll-nintendo-franchises-2d-vs-3d.452752477%2F&bvm=bv.145822982,d.amc&psig=AFQjCNHOyigUhIZUo-n_TeknGUPb-LYflA&ust=1485797699031760)
-
 - Real-time engine (as opposed to turn-based)
 - Emphasis on planned movements and strategic action to avoid alerting the A.I.
 - On procedurally generated levels:
@@ -21,7 +15,7 @@ The A.I. has the control of several mechanisms within the terrain such as the de
 
 ###Main goal of the A.I. [TBD according to lore]
 - [Proposal 1] The A.I. is extremely deceptive and likes to play games. Over the whole game you play under th
-e impression that you are escaping it but you are already doomed from the start and always being manipulated by the A.I. The only way for the player to win is to disregard completely the tips and tricks that are suggested to you along the way. Probably the player will only realize this is the way to beat the game after the first playthrough.
+e impression that you are escaping it but you are already doomed from the start and always being manipulated by the A.I. The only way for the player to win is to disregard completely the tips and tricks that are suggested to you along the way. Probably the player will only realize this is the way to beat the game after the first play-through.
 
 - [Proposal 2] Traditional A.I. that wants to kill / take possession of you. Being a huge being it will not sense that you are there immediately but as you go through the levels it gets increasingly aware of your presence. The player has to either kill the A.I. or successfully escape from the terrain.
 
