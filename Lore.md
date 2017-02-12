@@ -45,7 +45,7 @@ After exploring the cave for a while you notice some light stemming from the roc
 
 However, you are intrigued by a particular dense region of this plant and approach to inspect it more closely. You are fascinated by the patterns on the rock that seem almost hypnotic to you. You feel safe. You feel at home. You feel... (zzzt!) something hits your helmet (zzzt!) you feel your leg gettin slightly numb and you decide to run away from this moss. 
 
-It seems to react to your movement and to your being close. You navigate carefully through a maze of interconnected caves in order to escape the attention of the moss. 
+It seems to react to your movement and to you being close. You navigate carefully through a maze of interconnected caves in order to escape the attention of the moss. 
 
 After a long walk and crawl through the maze, you are again surrounded only by your own light. It feels lonely, somehow. But after some exploring you start to find signs that somebody has been here before you. A torn piece of clothing. An ancient broken electrical equipment. You wonder if these are the senders of the distress signal.
 
@@ -74,7 +74,7 @@ He continues to stare at you and says:
 
 - My name is ...
 
-- Okay, not a big deal. You have probably been here for a long time. We received a distress signal and decided to investigate this asteroid. Did you call us for help?
+- Okay, not a big deal. You have probably been here for a long time. We received a distress signal and decided to investigate this planet. Did you call us for help?
 
 - Help! - he says not breaking eye contact.
 
