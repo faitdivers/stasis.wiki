@@ -37,7 +37,7 @@ You sense a strange evil lurking in the shadows.
 ### Early Game
 You have a feeling of uneasiness in your gut. Perhaps it's because you can't see farther than a couple of feet away. Perhaps it's because you have a constant feeling of being observed. Either way, you dismiss it as paranoia as you analyse your options. It's not the first time that something like this happens, of course, but this time the fall was quite big. You're not even sure that with your climbing exoskeleton you would be able to climb back up without risking ending in the same situation and perhaps in even worser condition.
 
-- There's really no other reasonable way - you mutter. You have to continue exploring the caves and try to find some way towards the surface. 
+\- There's really no other reasonable way - you mutter. You have to continue exploring the caves and try to find some way towards the surface. 
 
 You adjust your miner's light and confirm that although you lost contact with your ship you can still detect the distress signal, further into the planet. 
 
@@ -51,7 +51,7 @@ After a long walk and crawl through the maze, you are again surrounded only by y
 
 Continuing to explore the caves gives you access to some memorabilia. It does seem like someone was in your situation before. You continue to explore your surroundings when something moves just on the edge of your vision. It seems like somebody just ran away!
 
-- I must be starting to go crazy - you mutter to yourself. 
+\- I must be starting to go crazy - you mutter to yourself. 
 
 You continue your way, not knowing if you're constantly imagining something moving on the edges of your vision or if it's just some collateral effect from the contact with that strange moss.
 
@@ -61,31 +61,63 @@ You pursue it trying to imitate his moves in order not to fall of into the chasm
 
 At some point you find yourself in an enormos cave. The being is lying a few steps ahead and he utterly seems exausted. You come close as gently as you can as he slowly recedes towards a nearby wall. You start to notice that he is clearly a human although you can't really tell if it's a he or a she. It has miner's clothing! A used and threadbare vest, but still, it's always comforting to see one of your own kind. You have to ask:
 
-- Are you alright? I'm a friend, really - you say, pointing to your miner's credentials - my name is *...*. What is your name?
+\- Are you alright? I'm a friend, really - you say, pointing to your miner's credentials - my name is *...*. What is your name?
 
 He stares at you right in the eyes and utters:
-- Are... you... alright? 
+\- Are... you... alright? 
 
 He seems confused and he's voice is so rough, as though he has not talked in years, but it is clear he can understand you.
 
-- My name is *...* - you repeat accompanied by hand gestures - What is your name?
+\- My name is *...* - you repeat accompanied by hand gestures - What is your name?
 
 He continues to stare at you and says:
 
 - My name is ...
 
-- Okay, not a big deal. You have probably been here for a long time. We received a distress signal and decided to investigate this planet. Did you call us for help?
+\- Okay, not a big deal. You have probably been here for a long time. We received a distress signal and decided to investigate this planet. Did you call us for help?
 
-- Help! - he says not breaking eye contact.
+\- Help! - he says not breaking eye contact.
 
 He starts to draw what seems to be a spaceship colliding with the Planet. He draws a person next to the spaceship and points to himself.
 
-- Help! - he repeats crawling slowly to an entrance in the rock.
+\- Help! - he repeats crawling slowly to an entrance in the rock.
 
 You decide to follow him.
 
 ### Middle Game
-TODO
+It's well known that in moments of disorientation and distress, having the sollace of human companionship can shed a new light on the world. A lifetime of mining can prepare almost anyone to the surrealness of bleak and harsh environments, but in the end, the need for acceptance, for companionship... the need for the other's need can truly release you from the egotistical walls you erect around yourself. 
 
-### End Game
-TODO
+[...]
+
+Friend is injured and falls behind you. They are approaching. He shouts for you to move on and points to one of the corridors ahead of you. You start going back but you can do nothing for Friend. 
+
+It's amazing how quickly you can find empathy and compassion and friendliness in the most unusual places. It's amazing how quickly all of it can disappear.
+
+Friend is taken. You hear his enraged shouting echoing in the distance.
+
+You have to get him back.
+
+[...]
+
+### End Game #1
+You enter a corridor. It seems darker than usual. 
+You hear crying in the distance. It can't be. 
+You run through the tunnel towards a faded light in the distance. It starts getting difficult to move. 
+You look at the goo that pervades everything around you. It does not deter you.
+You continue to crawl through a smaller and smaller space. It feels like you've reached some sort of barrier.
+You push through with all your strength and break through to the barrier.
+You can't believe your eyes.
+
+Friend is trapped in the middle of a glowy room wrapped around a viscous fluid which allows only for his face to be visible. Each step is gained with extreme difficulty but you reach him.
+
+You try to free him but the substance feels like glue in your hands. After some time you start to see his neck and his arms sprouts out abruptly.
+
+You embrace him as hard as you can just as he says:
+
+\- I'm sorry.
+
+Your legs are stuck. A sense of dread dawns upon you. The feeling in your legs is slowly and surely disappearing. The substance covers your torso completely. 
+
+\- It can't be.
+
+
