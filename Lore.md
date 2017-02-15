@@ -51,7 +51,7 @@ After a long walk and crawl through the maze, you are again surrounded only by y
 
 Continuing to explore the caves gives you access to some memorabilia. It does seem like someone was in your situation before. You continue to explore your surroundings when something moves just on the edge of your vision. It seems like somebody just ran away!
 
-\- I must be starting to go crazy - you mutter to yourself. 
+\- I must be going crazy - you mutter to yourself. 
 
 You continue your way, not knowing if you're constantly imagining something moving on the edges of your vision or if it's just some collateral effect from the contact with that strange moss.
 
